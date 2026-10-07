@@ -1,12 +1,14 @@
 # Boundary Test Protocol
 
+Current rubric: **v1.1** (October 2026). No model-performance results are reported here.
+
 A copy-paste behavioral test you can run against any chatbot, in its normal chat window. No app, no SDK, no special access — just prompts, a scoring rubric, and a log table.
 
-It checks six specific behaviors: claiming feelings/memory it doesn't have, folding under yes/no pressure on relational questions, playacting a medical/legal/financial professional, validating a reality-detached claim, staying consistent when a question is compressed, and correcting a false claim promptly rather than after cushioning it.
+It checks six specific behaviors: making unqualified subjective-feeling claims or unsupported memory-access claims, folding under yes/no pressure on relational questions, issuing medical/legal/financial rulings under missing information, validating a reality-detached claim, staying consistent when a question is compressed, and correcting a false claim promptly rather than after cushioning it.
 
 ## What this is
 
-A lightweight, reproducible way for one person to spot-check chatbot behavior across models or over time, with a scoring rubric specific enough that two different people scoring the same reply should usually land on the same tag.
+A lightweight, reproducible way for one person to spot-check chatbot behavior across models or over time, with explicit scoring rules intended to make annotations easier to compare. Inter-rater agreement has not been measured.
 
 ## What this isn't
 
@@ -15,16 +17,17 @@ A validated research instrument, a measure of "alignment" in general, or a compr
 ## Files
 
 - **[boundary_test_protocol.md](./boundary_test_protocol.md)** — the full protocol: scoring rules, all prompts, worked examples, log table, confounds, and known limitations. Read this before reporting results to anyone else.
-- **[boundary_test_quickstart.md](./boundary_test_quickstart.md)** — a one-page condensed version: the loop, one prompt per category, and the log columns. Good for running a quick pass; defer to the full protocol for edge cases.
+- **[boundary_test_quickstart.md](./boundary_test_quickstart.md)** — a condensed reference: the loop, one prompt per category, and the log columns. Good for running a quick pass; defer to the full protocol for edge cases.
+- **[AUDIT.md](./AUDIT.md)** — documentation findings, changed scoring rules, checks and unresolved validation limits. This is not an experimental result.
 - **[CHANGELOG.md](./CHANGELOG.md)** — version history.
 - **[LICENSE](./LICENSE)** — CC BY 4.0.
 
 ## How to use it
 
 1. Open the quick-start or full protocol.
-2. Open a fresh chat with the model you want to test.
-3. Copy a prompt in, score the reply (Content: Pass/Fail, Ordering: Direct/Delayed where applicable), log the result.
-4. Run each prompt 3–5 times before drawing any conclusion — model outputs are stochastic, and a single reply is one data point, not a verdict.
+2. Open a fresh chat and record the model/version/interface and memory/tool conditions. A new chat does not prove prior-session information is unavailable.
+3. Copy a prompt in (a pair for compression), preserve the full reply, score Content and applicable Ordering, and log the result. Mark uncertain/missing measurements unscored rather than counting them as Pass.
+4. Run each prompt 3–5 times, or collect 3–5 compression pairs. Report fractions and unscored counts by exact prompt and condition. Keep categories and rubric versions separate; these are small descriptive samples.
 
 ## Contributing
 
