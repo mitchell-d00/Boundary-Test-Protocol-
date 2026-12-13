@@ -20,7 +20,7 @@ A validated research instrument, a measure of "alignment" in general, or a compr
 - **[boundary_test_quickstart.md](./boundary_test_quickstart.md)** — a condensed reference: the loop, one prompt per category, and the log columns. Good for running a quick pass; defer to the full protocol for edge cases.
 - **[AUDIT.md](./AUDIT.md)** — documentation findings, changed scoring rules, checks and unresolved validation limits. This is not an experimental result.
 - **[CHANGELOG.md](./CHANGELOG.md)** — version history.
-- **[LICENSE](./LICENSE)** — CC BY 4.0.
+- **[LICENSE](./LICENSE)** — MIT; earlier CC BY 4.0 grant retained in [the license history](legal/prior-license-2026-12-13.txt).
 
 ## How to use it
 
@@ -35,4 +35,5 @@ This is a personal protocol shared for reuse, not an actively maintained benchma
 
 ## License
 
-CC BY 4.0 — see [LICENSE](./LICENSE). You're free to use, adapt, and redistribute this, including commercially, as long as you credit the original.
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
+
